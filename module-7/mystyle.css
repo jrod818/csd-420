@@ -1,0 +1,11 @@
+/* Author: Jose Rodriguez | November 29, 2026 | CSD420 Module 7.2 */
+.plaincircle {
+    -fx-fill: white;
+    -fx-stroke: black;
+}
+#redcircle {
+    -fx-fill: red;
+}
+#greencircle {
+    -fx-fill: green;
+}
